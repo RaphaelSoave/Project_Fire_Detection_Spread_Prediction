@@ -1,0 +1,10 @@
+fuel model,name,ROS ours (m/min),ROS Anderson 1982 (m/min),ratio
+1,Short grass,27.19,26.15,1.04
+2,Timber (grass and understory),10.9,11.73,0.93
+4,Chaparral / tall shrub,23.94,25.15,0.95
+5,Brush,4.86,6.04,0.81
+6,Dormant brush,9.91,10.73,0.92
+7,Southern rough,8.75,6.71,1.31
+8,Closed timber litter,0.59,0.54,1.1
+9,Hardwood litter,2.55,2.51,1.01
+10,Timber (litter and understory),2.64,2.65,1.0

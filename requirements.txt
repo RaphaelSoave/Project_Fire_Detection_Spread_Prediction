@@ -1,0 +1,11 @@
+# Model 1 – detection (GPU recommended; install torch with CUDA first, see README)
+ultralytics>=8.3
+
+# Model 2 – physics-based spread (CPU)
+numpy
+pandas
+scipy
+matplotlib
+rasterio
+requests
+numba
