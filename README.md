@@ -1,5 +1,9 @@
 # Fire Detection and Spread Prediction
 
+**Contributors :** 
+Raphael Soave raphael.soave@efrei.net
+Matéo Biaut mateo.biaut@efrei.net
+
 **Can we see a wildfire early, and say where it will be in the next hours?**
 
 This project chains two models:
